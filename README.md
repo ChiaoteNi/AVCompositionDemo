@@ -1,6 +1,8 @@
+
+
 # AVCompositionDemo
 
-本系列將分成三部分：
+本系列將分成四部分：
 
 ### PART I - AVComposition 的簡介 (9/13)
 - 將介紹如果使用AVComposition，你大致需要實作＆經過什麼流程
